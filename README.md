@@ -1,11 +1,8 @@
-#importing the module
-from chempy import chemistry
+# Paradise Nursery Shopping Application
 
-#creating the reaction
-reaction=chemistry.Reaction({'C':2,'02':1},{'CO2':2})
+**Student:** Ojas Kulkarni  
+**PRN:** 12415417
 
-#displaying the reaction 
-print(reaction)
+Responsive React and Redux Toolkit houseplant shopping application. Includes a Paradise Nursery landing page, company information, three categories with six plants each, add-to-cart controls, live cart count, quantity controls, delete, totals, checkout notice, and continue shopping.
 
-#displaying the reaction order
-print(reaction.order())
+Run locally with `npm install` and `npm run dev`.
