@@ -1,0 +1,9 @@
+const photo=(id)=>'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=700&q=80';
+export const categories=[
+{name:'Air Purifying Plants',description:'Freshen your space with beautiful, easy-care greenery.',plants:[
+{id:'a1',name:'Snake Plant',price:399,image:photo('photo-159369150	debug')},{id:'a2',name:'Peace Lily',price:499,image:photo('photo-159369150	debug')},{id:'a3',name:'Areca Palm',price:599,image:photo('photo-1614594975525-e45190c55d0b')},{id:'a4',name:'Spider Plant',price:299,image:photo('photo-1572688484438-313a6e50c333')},{id:'a5',name:'Golden Pothos',price:349,image:photo('photo-1600411832986-5a4476b64a1c')},{id:'a6',name:'Rubber Plant',price:549,image:photo('photo-1501004318641-b39e6451bec6')}]},
+{name:'Low Maintenance Plants',description:'Perfect picks for beginners and busy plant parents.',plants:[
+{id:'l1',name:'ZZ Plant',price:449,image:photo('photo-1509423350716-97f9360b4e09')},{id:'l2',name:'Jade Plant',price:299,image:photo('photo-1509423350716-97f9360b4e09')},{id:'l3',name:'Aloe Vera',price:249,image:photo('photo-1509423350716-97f9360b4e09')},{id:'l4',name:'Cactus Mix',price:199,image:photo('photo-1459411552884-841db9b3cc2a')},{id:'l5',name:'Chinese Evergreen',price:499,image:photo('photo-1497250681960-ef046c08a56e')},{id:'l6',name:'Dracaena',price:599,image:photo('photo-1485955900006-10f4d324d411')}]},
+{name:'Indoor Flowering Plants',description:'Add a cheerful splash of colour to your home.',plants:[
+{id:'f1',name:'Anthurium',price:699,image:photo('photo-1490750967868-88aa4486c946')},{id:'f2',name:'African Violet',price:349,image:photo('photo-1490750967868-88aa4486c946')},{id:'f3',name:'Orchid',price:799,image:photo('photo-1566907225472-5e4c6f3a5c47')},{id:'f4',name:'Kalanchoe',price:299,image:photo('photo-1490750967868-88aa4486c946')},{id:'f5',name:'Bromeliad',price:649,image:photo('photo-1490750967868-88aa4486c946')},{id:'f6',name:'Peace Lily Bloom',price:549,image:photo('photo-159369150	debug')}]}
+];
